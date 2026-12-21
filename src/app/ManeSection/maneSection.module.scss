@@ -1,0 +1,120 @@
+.all {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+.allHidden {
+  position: fixed;
+  opacity: 0;
+  transition: opacity 2s ease-out;
+}
+.one {
+  background-color: #354D37;
+  height: 100vh;
+  width: 100vw;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  position: relative;
+  opacity: 1;
+}
+.oneHidden {
+  position: fixed;
+  opacity: 0;
+  transition: opacity 2s ease-out;
+}
+.text {
+  width: 300px;
+  position: absolute;
+  top: 13.6vh;
+  left: calc(50%);
+  transform: translateX(-50%);
+  z-index: 20;
+}
+.text1 {
+  font-family: var(--fontCormorantInfant);
+  font-size: 25px;
+  line-height: 25px;
+  color: #FFFDF6;
+  text-align: center;
+  text-transform: uppercase;
+}
+.text3 {
+  font-family: var(--fontSnellRoundhand);
+  font-size: 50px;
+  line-height: 50px;
+  color: #FFFDF6;
+  text-align: center;
+}
+.p1 {
+  height: 133px;
+  position: absolute;
+  top: 45vh;
+  left: calc(50% - 73px);
+  z-index: 20;
+}
+
+.text2 {
+  font-family: var(--fontCormorantGaramond);
+  font-size: 18px;
+  line-height: 22px;
+  color: #FFFDF6;
+  text-align: center;
+  width: 270px;
+  position: absolute;
+  bottom: 13.6vh;
+  left: calc(50%);
+  transform: translateX(-50%);
+  z-index: 20;
+}
+.p2 {
+  width: 889.4px;
+  position: absolute;
+  bottom: 41.09vh;
+  left: calc(50% - 444.7px);
+  z-index: 15;
+}
+.p2Hidden {
+  opacity: 0;
+  transform: translateY(-300px);
+  transition:  opacity 2s ease-out, transform 2s ease-out;
+}
+.p3 {
+  width: 889.4px;
+  position: absolute;
+  top: 39.58vh;
+  left: calc(50% - 444.7px);
+  z-index: 10;
+  opacity: 1;
+}
+.p3Hidden {
+  opacity: 0;
+  transform: translateY(300px);
+  transition:  opacity 2s ease-out, transform 2s ease-out;
+}
+
+
+.p3 {
+  width: 889.4px;
+  position: absolute;
+  top: 39.58vh;
+  left: calc(50% - 444.7px);
+  z-index: 10;
+  opacity: 1;
+}
+
+.p3Hidden {
+  animation: slideDownThenFade 2s ease-out forwards;
+}
+
+
+.two {
+  position: fixed;
+  opacity: 0;
+}
+.twoHidden {
+  position: unset;
+  opacity: 1;
+  transition: opacity 2s ease-out;
+}
