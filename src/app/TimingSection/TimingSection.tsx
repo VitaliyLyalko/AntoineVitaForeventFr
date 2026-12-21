@@ -82,7 +82,7 @@ const TimingSection = () => {
             <div className={s.icon5}>
               <TimingFive />
             </div>
-            <p className={s.one}>21h00</p>
+            <p className={s.one}>Soirée DJ</p>
             <p className={s.two}>22h00</p>
           </div>
           <div className={s.t1}>
